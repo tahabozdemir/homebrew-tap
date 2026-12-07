@@ -1,6 +1,6 @@
 cask "eqbase" do
-  version "1.11.0"
-  sha256 "14a3e6e121ee4dbb349df005039a07cf99096a3f4be8f8f2b0e5be2e8e10af86"
+  version "1.12.0"
+  sha256 "41dafdb813ad81e736bc031afdc4fb7b30998b96b96d2ea4160967128aaa6ea6"
 
   # The VERSIONED artifact on the download host. Not dl.eqbase.app/EQBase.dmg: that alias is
   # rewritten on every release and its checksum would go stale the moment the next one ships.
